@@ -1,0 +1,69 @@
+{
+  "bowls": {
+    "job": "BOWLS-CLEAN1_STACK_BOWLS_S0_L19-LIVE-20261123T083833921033Z",
+    "terminal_sha256": "673573f9554c4db6eab36a06db6e15a748f944fb3e9e3e1f86fa3ded8e39a264",
+    "native_end": true,
+    "native_success": true,
+    "source_files_sha256": {
+      "table_1000/integrations/robodojo/worker_skills/bowls/approach_geometry.py": "9a2ec2d52f9341d32f4e485addd1c2eba5c5b78b0b9efb29517e5d2eefaff398",
+      "table_1000/integrations/robodojo/worker_skills/bowls/bounded_release.py": "dc933619daa007f62b83603ae92c923d8739a3f9b10d20a2ba66b2849b875843",
+      "table_1000/integrations/robodojo/worker_skills/bowls/bowls_expert.py": "ee056630c03cf81400a5f16a859b194a27271a4512e4b0fc81a1a7146e416e52",
+      "table_1000/integrations/robodojo/worker_skills/bowls/case_selection.py": "7bd5a1e1807606e93e1ac1a697d569c63f73f10f34a3bffa4b1937593b8b2075",
+      "table_1000/integrations/robodojo/worker_skills/bowls/contact_observer.py": "414c2fbbda92206afc99011222fa62533ceb3e201026dd349e6db11d360b3d76",
+      "table_1000/integrations/robodojo/worker_skills/bowls/native_adapter.py": "0110c444ff77b9f642c988a440689233c3055a047992450bebcdb946e3e11a2d",
+      "table_1000/integrations/robodojo/worker_skills/bowls/order_selector.py": "ac81f8f7c9f71850411c6eeb4690b8dccd17cdc0797f5f2943885a0972e3a57a",
+      "table_1000/integrations/robodojo/worker_skills/bowls/relocation_geometry.py": "ddd08409b13082653325a2d0126e7ea32c4b0d9deeb61906c687d74082698f4f",
+      "table_1000/integrations/robodojo/worker_skills/bowls/rim_frames.py": "01bad9f073245a283e1be215795384f601e26704c749eabab29dca2044c6fd4e",
+      "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py": "6cde29e3cb6c2b2b8d9f89768bf165c6c00552120daefbd3ff4ad92e0bc77934",
+      "table_1000/integrations/robodojo/worker_skills/bowls/table_lift_evidence.py": "0e646af50e373773cf4d1979b37156fa437b2577c69596b554e3b8d4d765f3b2",
+      "table_1000/integrations/robodojo/worker_skills/bowls/trajectory_pregrasp.py": "5a2a3a0bc91b32f56c870f12759ce83360069d2b1965b90ea55936225c0861ab"
+    }
+  },
+  "bottles": {
+    "job": "BOTTLES-R2-S0L20-E309-T284-20261123T044209483188Z",
+    "terminal_sha256": "d45b97a09162fdf34f8ffeac88ec2715028fc8c10231d9ecab395bfabd0f0a99",
+    "native_end": true,
+    "native_success": true,
+    "source_files_sha256": {
+      "table_1000/integrations/robodojo/worker_skills/bottles/full_remaining_v005.py": "4e510cada55a7ff8b94f6a3a8fbdc723e2ca4f8df31f07f61eca896ae40543e8",
+      "table_1000/integrations/robodojo/worker_skills/bottles/r2s0l20_original_white_transfer.py": "8fae8532da9aaed71c94e5df3423e85ec7bb4abd4fea09ee97d51862fae6d9d1",
+      "table_1000/integrations/robodojo/worker_skills/bottles/right_pickup_handover.py": "1940f7589770572b0017393808152cea043189a12093ed2c1e725da062801e8d"
+    }
+  },
+  "fold": {
+    "job": "FOLD-R1-S2L10-T185-A3-20261122T114026Z",
+    "terminal_sha256": "896478476d9635d5e302e905d47c383ab306735e5e41ce8834177ec75ea7c76f",
+    "native_end": true,
+    "native_success": true,
+    "source_files_sha256": {
+      "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py": "e54c143812b32ad551779e24d98432184d8d2d2ef7b94c690a8dea0406161bd0"
+    }
+  },
+  "liquid": {
+    "job": "LIQUID-R1-S0L10-POUR040-20261121T001839",
+    "terminal_sha256": "4700628b86ead474a111f4f1bbf49c196f4c9d2a4731000b17f814d23913fe40",
+    "native_end": true,
+    "native_success": true,
+    "source_files_sha256": {
+      "table_1000/integrations/robodojo/worker_skills/liquid/legacy_hold_baseline.py": "ae4b0519309f923c414b7c421e004ae32e541d4504768aa1c325947874a9e3c2",
+      "table_1000/integrations/robodojo/worker_skills/liquid/liquid_semantic_skill.py": "715d2fc89444ff85c0269ebbb57d5e67b7ec9775e37f6ccc477bd582be5c71a3",
+      "table_1000/integrations/robodojo/worker_skills/liquid/liquid_state_audit.py": "7bd334b79b0f6a70693f757a623560ea05012347c51b14e8ab86850a8ab09faa",
+      "table_1000/integrations/robodojo/worker_skills/liquid/liquid_x5_collision_observer.py": "cfe76918c69a6465433ec5ad2469adfdd3db098895ff71f26596532083933e22",
+      "table_1000/integrations/robodojo/worker_skills/liquid/slow_pour_schedule.py": "bcd69e714f775e595208f9afadce166a7eaa6f182d5d0771dfcad3f06c0a5f52"
+    }
+  },
+  "egg": {
+    "source_archive": "fill_egg_holder/erazer_captured_axis_grasp_v08",
+    "evidence": "历史组件，未核实对应运行的任务终局。",
+    "source_files_sha256": {
+      "table_1000/integrations/robodojo/worker_skills/egg/native_placement_motion.py": "96e63ff60fb7e11dd50eeeec4e6110a58ab337d0ac345756dfee936981a42ae0"
+    }
+  },
+  "toast": {
+    "source_archive": "cap-make-toast-fork-20261028/code",
+    "evidence": "历史组件，未核实对应运行的任务终局。",
+    "source_files_sha256": {
+      "table_1000/integrations/robodojo/worker_skills/toast/screened_motion_v82.py": "f9c637988a9f0ae2b7698e7bdff71177269e4bf1c12f6b163d96df8bb545ccca"
+    }
+  }
+}

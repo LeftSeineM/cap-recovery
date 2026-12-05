@@ -1,0 +1,658 @@
+[
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "抓取物体或指定部位",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "grasp",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "抓取并验证抬升",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "pick",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "松开并撤离",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "release",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "向另一只手交接",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "handover",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "按世界位移运动",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "move_by_displacement",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "沿方向推动目标",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "push",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "将薄物体移至可抓桌边",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "slide_to_edge",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "将持物放入指定区域",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "place",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "扶稳柜体后开闭滑动抽屉",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "braced_drawer",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "空闲臂回准备位",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "ready",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "调整可达空间",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "make_room",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "张开夹爪",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "open_gripper",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "通用工具",
+    "level": "原子",
+    "label": "闭合夹爪",
+    "source": "table_1000/experts/skills/__init__.py",
+    "symbol": "close_gripper",
+    "requires": "Table-1000 ctx；资产、碰撞几何、机械臂和规划器有效。"
+  },
+  {
+    "family": "语义放置",
+    "level": "组合",
+    "label": "打开滑动部件",
+    "source": "table_1000/experts/skills/semantic.py",
+    "symbol": "open",
+    "requires": "已绑定场景物体、支撑面或容器；开闭操作适用于滑动关节。"
+  },
+  {
+    "family": "语义放置",
+    "level": "组合",
+    "label": "关闭滑动部件",
+    "source": "table_1000/experts/skills/semantic.py",
+    "symbol": "close",
+    "requires": "已绑定场景物体、支撑面或容器；开闭操作适用于滑动关节。"
+  },
+  {
+    "family": "语义放置",
+    "level": "组合",
+    "label": "按目标放置",
+    "source": "table_1000/experts/skills/semantic.py",
+    "symbol": "put",
+    "requires": "已绑定场景物体、支撑面或容器；开闭操作适用于滑动关节。"
+  },
+  {
+    "family": "语义放置",
+    "level": "组合",
+    "label": "放到表面",
+    "source": "table_1000/experts/skills/semantic.py",
+    "symbol": "place_on",
+    "requires": "已绑定场景物体、支撑面或容器；开闭操作适用于滑动关节。"
+  },
+  {
+    "family": "语义放置",
+    "level": "组合",
+    "label": "放入容器",
+    "source": "table_1000/experts/skills/semantic.py",
+    "symbol": "place_inside",
+    "requires": "已绑定场景物体、支撑面或容器；开闭操作适用于滑动关节。"
+  },
+  {
+    "family": "结果检查",
+    "level": "检查",
+    "label": "检查在指定表面",
+    "source": "table_1000/experts/skills/semantic.py",
+    "symbol": "on",
+    "requires": "使用同一 ctx 的场景几何；按调用方任务选择最终谓词。"
+  },
+  {
+    "family": "结果检查",
+    "level": "检查",
+    "label": "检查位于容器内",
+    "source": "table_1000/experts/skills/semantic.py",
+    "symbol": "inside",
+    "requires": "使用同一 ctx 的场景几何；按调用方任务选择最终谓词。"
+  },
+  {
+    "family": "结果检查",
+    "level": "检查",
+    "label": "检查容器内支撑",
+    "source": "table_1000/experts/skills/semantic.py",
+    "symbol": "supported_inside",
+    "requires": "使用同一 ctx 的场景几何；按调用方任务选择最终谓词。"
+  },
+  {
+    "family": "结果检查",
+    "level": "检查",
+    "label": "汇总存放结果",
+    "source": "table_1000/experts/skills/semantic.py",
+    "symbol": "storage_result",
+    "requires": "使用同一 ctx 的场景几何；按调用方任务选择最终谓词。"
+  },
+  {
+    "family": "动作衔接",
+    "level": "组合",
+    "label": "按下游要求组合动作",
+    "source": "table_1000/experts/skills/chain.py",
+    "symbol": "chain",
+    "requires": "后续动作声明持物约束；上下游使用同一个 ctx。"
+  },
+  {
+    "family": "麻将",
+    "level": "组合",
+    "label": "按顺序亮两或三张牌",
+    "source": "table_1000/integrations/robodojo/mahjong_cap/__init__.py",
+    "symbol": "reveal_tiles",
+    "requires": "单环境；确认手牌姿态、目标绑定、last_command、唯一原生提交器。"
+  },
+  {
+    "family": "麻将",
+    "level": "组合",
+    "label": "完整碰杠专家入口",
+    "source": "table_1000/integrations/robodojo/mahjong_cap/__init__.py",
+    "symbol": "expert",
+    "requires": "单环境；确认手牌姿态、目标绑定、last_command、唯一原生提交器。"
+  },
+  {
+    "family": "麻将",
+    "level": "原子",
+    "label": "接触推倒一张直立牌",
+    "source": "table_1000/integrations/robodojo/mahjong_cap/__init__.py",
+    "symbol": "topple_tile",
+    "requires": "目标直立、旁牌守卫已安装、夹爪入口与归档模板匹配。"
+  },
+  {
+    "family": "麻将",
+    "level": "执行",
+    "label": "世界位姿跟踪",
+    "source": "table_1000/integrations/robodojo/mahjong_cap/motion.py",
+    "symbol": "Motion.move",
+    "requires": "Motion 实例持有同作业上一条双臂指令。"
+  },
+  {
+    "family": "麻将",
+    "level": "执行",
+    "label": "原生单步提交",
+    "source": "table_1000/integrations/robodojo/mahjong_cap/motion.py",
+    "symbol": "Motion.send",
+    "requires": "Motion 实例持有同作业上一条双臂指令。"
+  },
+  {
+    "family": "麻将",
+    "level": "阶段",
+    "label": "左手取补牌",
+    "source": "table_1000/integrations/robodojo/mahjong_cap/bonus_pickup.py",
+    "symbol": "run_bonus",
+    "requires": "补牌初姿满足 v020 抓取先验，提供同作业输出目录。"
+  },
+  {
+    "family": "麻将",
+    "level": "阶段",
+    "label": "双手交接补牌",
+    "source": "table_1000/integrations/robodojo/mahjong_cap/bonus_handover.py",
+    "symbol": "run_handover",
+    "requires": "已有同作业左持牌凭据，能检查接收臂独立持物。"
+  },
+  {
+    "family": "麻将",
+    "level": "阶段",
+    "label": "右侧最末落牌与释放",
+    "source": "table_1000/integrations/robodojo/mahjong_cap/place.py",
+    "symbol": "run_place",
+    "requires": "有真实接收臂凭据，同作业 ID、实际资产边界和右端空位匹配。"
+  },
+  {
+    "family": "麻将",
+    "level": "几何",
+    "label": "计算最右落点",
+    "source": "table_1000/integrations/robodojo/mahjong_cap/rightmost_target.py",
+    "symbol": "runtime_target",
+    "requires": "提供实际牌几何、位姿和间隙。"
+  },
+  {
+    "family": "搭塔",
+    "level": "阶段",
+    "label": "约束下搬运持物",
+    "source": "table_1000/experts/robodojo_tower/tower_cap/skills.py",
+    "symbol": "carry_held_object",
+    "requires": "按 v031 教程构建包，给定 Runtime、保护对象、持物与支撑证据。"
+  },
+  {
+    "family": "搭塔",
+    "level": "阶段",
+    "label": "支撑确认后释放",
+    "source": "table_1000/experts/robodojo_tower/tower_cap/skills.py",
+    "symbol": "release_on_support",
+    "requires": "按 v031 教程构建包，给定 Runtime、保护对象、持物与支撑证据。"
+  },
+  {
+    "family": "搭塔",
+    "level": "阶段",
+    "label": "受保护撤离",
+    "source": "table_1000/experts/robodojo_tower/tower_cap/skills.py",
+    "symbol": "withdraw_after_release",
+    "requires": "按 v031 教程构建包，给定 Runtime、保护对象、持物与支撑证据。"
+  },
+  {
+    "family": "搭塔",
+    "level": "阶段",
+    "label": "清空并归位",
+    "source": "table_1000/experts/robodojo_tower/tower_cap/skills.py",
+    "symbol": "clear_and_park",
+    "requires": "按 v031 教程构建包，给定 Runtime、保护对象、持物与支撑证据。"
+  },
+  {
+    "family": "搭塔",
+    "level": "阶段",
+    "label": "单臂拾放塔块",
+    "source": "table_1000/experts/robodojo_tower/tower_cap/skills.py",
+    "symbol": "pick_place_block",
+    "requires": "按 v031 教程构建包，给定 Runtime、保护对象、持物与支撑证据。"
+  },
+  {
+    "family": "搭塔",
+    "level": "阶段",
+    "label": "双臂放置塔板",
+    "source": "table_1000/experts/robodojo_tower/tower_cap/skills.py",
+    "symbol": "place_board_bimanual",
+    "requires": "按 v031 教程构建包，给定 Runtime、保护对象、持物与支撑证据。"
+  },
+  {
+    "family": "搭塔",
+    "level": "检查",
+    "label": "计算支撑间隙",
+    "source": "table_1000/experts/robodojo_tower/tower_cap/support_release.py",
+    "symbol": "support_report",
+    "requires": "提供物体几何、支撑面或稳定观测序列。"
+  },
+  {
+    "family": "搭塔",
+    "level": "检查",
+    "label": "检查结构稳定性",
+    "source": "table_1000/experts/robodojo_tower/tower_cap/support_release.py",
+    "symbol": "stability_report",
+    "requires": "提供物体几何、支撑面或稳定观测序列。"
+  },
+  {
+    "family": "搭塔",
+    "level": "检查",
+    "label": "检查平行夹面抬升",
+    "source": "table_1000/experts/robodojo_tower/tower_cap/grasp_diagnostic.py",
+    "symbol": "verify_parallel_face_lift",
+    "requires": "同一 RoboDojo Runtime 内有夹爪与目标实时状态。"
+  },
+  {
+    "family": "叠衣",
+    "level": "几何",
+    "label": "由布料触点反算手腕目标",
+    "source": "table_1000/experts/cloth_grasp.py",
+    "symbol": "contact_to_wrist_xyz",
+    "requires": "米制世界坐标、wxyz 手腕姿态和工具偏移。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "进入预抓关节位",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.move_pregrasp_joint",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "开闭夹爪",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.grip",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "校验持碗",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.held_check",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "分段试抬",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.prove_segmented_lift",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "搬运并叠放",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.transfer",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "完成释放后的转移",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.finish_released_transfer",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "空手避让",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.empty_arm_clearance",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "回准备位",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.return_home",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "移碗至桌面",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.transfer_to_table",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "阶段",
+    "label": "检查桌面放置",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/shared_skills.py",
+    "symbol": "SharedSkills.observe_table_placement",
+    "requires": "保持原 worker 的实时 bowl 轮廓、手部几何、姿态、接触观测与原生规划。"
+  },
+  {
+    "family": "叠碗",
+    "level": "组合",
+    "label": "执行剩余叠层",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/bowls_expert.py",
+    "symbol": "BowlsExpert.execute_remaining",
+    "requires": "必须有已初始化的 BowlsExpert、作业选择及阶段信息。"
+  },
+  {
+    "family": "叠碗",
+    "level": "组合",
+    "label": "首次放置后续接",
+    "source": "table_1000/integrations/robodojo/worker_skills/bowls/bowls_expert.py",
+    "symbol": "BowlsExpert.resume_after_first",
+    "requires": "必须有已初始化的 BowlsExpert、作业选择及阶段信息。"
+  },
+  {
+    "family": "瓶子",
+    "level": "阶段",
+    "label": "右手取瓶并按实测参考交接",
+    "source": "table_1000/integrations/robodojo/worker_skills/bottles/right_pickup_handover.py",
+    "symbol": "acquire",
+    "requires": "调用方提供同资产抓取与交接参考、真实持物状态、原生提交器与守卫。"
+  },
+  {
+    "family": "瓶子",
+    "level": "阶段",
+    "label": "原白瓶交接",
+    "source": "table_1000/integrations/robodojo/worker_skills/bottles/r2s0l20_original_white_transfer.py",
+    "symbol": "acquire",
+    "requires": "特定源布局与资产参考适用；切换物体前核对物体和夹持状态。"
+  },
+  {
+    "family": "瓶子",
+    "level": "组合",
+    "label": "接管后清理剩余瓶子",
+    "source": "table_1000/integrations/robodojo/worker_skills/bottles/full_remaining_v005.py",
+    "symbol": "run",
+    "requires": "原布局绑定、restore_runtime、bin 判据和同版本 tower_cap；内部阶段限父调用。"
+  },
+  {
+    "family": "瓶子",
+    "level": "组合",
+    "label": "持瓶搬运",
+    "source": "table_1000/integrations/robodojo/worker_skills/bottles/full_remaining_v005.py",
+    "symbol": "run.carry",
+    "requires": "原布局绑定、restore_runtime、bin 判据和同版本 tower_cap；内部阶段限父调用。"
+  },
+  {
+    "family": "瓶子",
+    "level": "组合",
+    "label": "入桶与释放",
+    "source": "table_1000/integrations/robodojo/worker_skills/bottles/full_remaining_v005.py",
+    "symbol": "run.deposit",
+    "requires": "原布局绑定、restore_runtime、bin 判据和同版本 tower_cap；内部阶段限父调用。"
+  },
+  {
+    "family": "倒液体",
+    "level": "组合",
+    "label": "接近续倒与联合撤离",
+    "source": "table_1000/integrations/robodojo/worker_skills/liquid/liquid_semantic_skill.py",
+    "symbol": "run",
+    "requires": "已倾斜的源入口、实测容器口和粒子状态、源配置与匹配的 tower_cap。内部阶段限父调用。"
+  },
+  {
+    "family": "倒液体",
+    "level": "组合",
+    "label": "安置支撑杯",
+    "source": "table_1000/integrations/robodojo/worker_skills/liquid/liquid_semantic_skill.py",
+    "symbol": "run.park_cup_support",
+    "requires": "已倾斜的源入口、实测容器口和粒子状态、源配置与匹配的 tower_cap。内部阶段限父调用。"
+  },
+  {
+    "family": "倒液体",
+    "level": "组合",
+    "label": "检查有支撑持物",
+    "source": "table_1000/integrations/robodojo/worker_skills/liquid/liquid_semantic_skill.py",
+    "symbol": "run.park_cup_support.check_supported_hold",
+    "requires": "已倾斜的源入口、实测容器口和粒子状态、源配置与匹配的 tower_cap。内部阶段限父调用。"
+  },
+  {
+    "family": "倒液体",
+    "level": "组合",
+    "label": "读取液体判据",
+    "source": "table_1000/integrations/robodojo/worker_skills/liquid/liquid_semantic_skill.py",
+    "symbol": "run.read_fluid_predicate",
+    "requires": "已倾斜的源入口、实测容器口和粒子状态、源配置与匹配的 tower_cap。内部阶段限父调用。"
+  },
+  {
+    "family": "倒液体",
+    "level": "轨迹",
+    "label": "在关节指令间插值",
+    "source": "table_1000/integrations/robodojo/worker_skills/liquid/slow_pour_schedule.py",
+    "symbol": "paced_commands",
+    "requires": "给定原始关节指令及三阶段计划；保留撤离段。"
+  },
+  {
+    "family": "倒液体",
+    "level": "轨迹",
+    "label": "细分接近和倾倒段",
+    "source": "table_1000/integrations/robodojo/worker_skills/liquid/slow_pour_schedule.py",
+    "symbol": "paced_stages",
+    "requires": "给定原始关节指令及三阶段计划；保留撤离段。"
+  },
+  {
+    "family": "倒液体",
+    "level": "检查",
+    "label": "核验液体边界",
+    "source": "table_1000/integrations/robodojo/worker_skills/liquid/liquid_state_audit.py",
+    "symbol": "validate_boundary",
+    "requires": "所给源轨迹与实时读回对应同一步。"
+  },
+  {
+    "family": "倒液体",
+    "level": "检查",
+    "label": "比较恢复读回",
+    "source": "table_1000/integrations/robodojo/worker_skills/liquid/liquid_state_audit.py",
+    "symbol": "compare_readback",
+    "requires": "所给源轨迹与实时读回对应同一步。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "平滑改变单夹爪开度",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "_set_gripper_smooth",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "受检查的单臂运动",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "_move_arm_checked",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "抓袖搬运并放手",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "_execute_pick_carry_release",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "受检查的双臂同步运动",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "_move_dual_arms_checked",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "双夹爪渐变",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "_set_both_grippers_smooth",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "抓下摆同步折叠",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "_execute_sync_two_arm_hem_fold",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "撤手回原点",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "_retract_arms_to_origin",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "判定剩余阶段",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "determine_next_stage",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "读取原生折衣检查",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "evaluate_native_fold_checks",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "叠衣",
+    "level": "阶段",
+    "label": "执行剩余折衣后缀",
+    "source": "table_1000/integrations/robodojo/worker_skills/fold/fold_r1_s2_l10_a3_policy.py",
+    "symbol": "run_takeover_suffix",
+    "requires": "需要源 worker、衣物网格、关节状态、双臂约束及对应衣物参数。下划线函数为包内调用。"
+  },
+  {
+    "family": "鸡蛋",
+    "level": "历史组件",
+    "label": "持蛋移到槽位上方",
+    "source": "table_1000/integrations/robodojo/worker_skills/egg/native_placement_motion.py",
+    "symbol": "NativePlacementMotion.move_to_above",
+    "requires": "需要原鸡蛋任务规划器、夹持和碰撞查询及原作业同级模块。"
+  },
+  {
+    "family": "鸡蛋",
+    "level": "历史组件",
+    "label": "根据当前持物姿态规划下降",
+    "source": "table_1000/integrations/robodojo/worker_skills/egg/native_placement_motion.py",
+    "symbol": "NativePlacementMotion.plan_current_lowering",
+    "requires": "需要原鸡蛋任务规划器、夹持和碰撞查询及原作业同级模块。"
+  },
+  {
+    "family": "鸡蛋",
+    "level": "历史组件",
+    "label": "执行已检查的下降路径",
+    "source": "table_1000/integrations/robodojo/worker_skills/egg/native_placement_motion.py",
+    "symbol": "NativePlacementMotion.execute_checked_lowering",
+    "requires": "需要原鸡蛋任务规划器、夹持和碰撞查询及原作业同级模块。"
+  },
+  {
+    "family": "吐司",
+    "level": "历史组件",
+    "label": "检查复用轨迹与当前关节起点",
+    "source": "table_1000/integrations/robodojo/worker_skills/toast/screened_motion_v82.py",
+    "symbol": "validate_replay",
+    "requires": "需要六关节起点与原生成功规划结果；执行另需原任务 expert 和 robot。"
+  },
+  {
+    "family": "吐司",
+    "level": "历史组件",
+    "label": "执行筛选轨迹并验证末端跟踪",
+    "source": "table_1000/integrations/robodojo/worker_skills/toast/screened_motion_v82.py",
+    "symbol": "execute_replay",
+    "requires": "需要六关节起点与原生成功规划结果；执行另需原任务 expert 和 robot。"
+  }
+]
