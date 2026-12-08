@@ -1,0 +1,84 @@
+{
+  "case": {
+    "round": 3,
+    "selector": 2,
+    "layout": 4,
+    "sol_annotation_video_frame": 507,
+    "takeover_video_frame": 510,
+    "takeover_control_step": 500
+  },
+  "samples_per_configuration": 1,
+  "runs": [
+    {
+      "job": "196365",
+      "last_native": 956,
+      "commands": 456,
+      "wall_s": 371.014901401,
+      "physics_s": 362.16801720205694,
+      "rtf": 0.9761549086962921,
+      "native_end": true,
+      "native_success": true
+    },
+    {
+      "job": "211570",
+      "last_native": 956,
+      "commands": 456,
+      "wall_s": 207.723145698,
+      "physics_s": 207.5200098566711,
+      "rtf": 0.9990220837420581,
+      "native_end": true,
+      "native_success": true
+    },
+    {
+      "job": "211588",
+      "last_native": 942,
+      "commands": 442,
+      "wall_s": 180.993067354,
+      "physics_s": 180.98400859627873,
+      "rtf": 0.9999499496977773,
+      "native_end": true,
+      "native_success": true
+    },
+    {
+      "job": "211939",
+      "last_native": 941,
+      "commands": 441,
+      "wall_s": 145.920811203,
+      "physics_s": 145.6480069179088,
+      "rtf": 0.998130463483295,
+      "native_end": true,
+      "native_success": true
+    },
+    {
+      "job": "211947",
+      "last_native": 942,
+      "commands": 442,
+      "wall_s": 128.907763035,
+      "physics_s": 128.7680061161518,
+      "rtf": 0.9989158378397255,
+      "native_end": true,
+      "native_success": true
+    }
+  ],
+  "final_run_intervals": {
+    "same_segment": {
+      "intervals": 340,
+      "physics_s": 75.26399999999998,
+      "wall_s": 69.54870458100004
+    },
+    "other": {
+      "intervals": 101,
+      "physics_s": 32.971999999999994,
+      "wall_s": 29.267800512
+    },
+    "queued_without_explicit_receipt": []
+  },
+  "source_files_sha256": {
+    "196365_对照.json": "84ba55c8ec17eac85bb88662cc491f4016f37e44d140d876c5769d2091a7f819",
+    "211570_对照.json": "5617e1c70ddbd981de73aae12f24b3634ecb8d32cbaa82773465033ddf9d37d0",
+    "211588_对照.json": "53f1ec0ed33ed5c54c26dbb50f91a35912cca5b482eaaa1a1890b056c9c860fc",
+    "211939_计时.json": "5892132e9516f10842355987b70be147112a1a2b230b55f7055611bff7719ce0",
+    "211947_计时.json": "862365ecbdeed5cf0cdabac6267998f2880f5e1062e88963a7d26a5681e79a14",
+    "分段内部等待核对.json": "282ffcdb10a6bf316c42c900feacd1ebf70eb11fa7b5d6c4e9bb668a1da99c64"
+  }
+}

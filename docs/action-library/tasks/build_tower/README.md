@@ -9,3 +9,5 @@
 **S0 执行。** 单臂或双臂连续 IK、轨迹跟踪和结构扰动监视。恢复及撤离共用原生 1050 步预算。见[操作手册](../../../tutorials/robodojo-tower-recovery.md)和[源码版本清单](../../../../table_1000/experts/robodojo_tower/release.json)。
 
 **证据。** v031 有一例开发后终局成功和两例冻结首次复用成功。盖块、板和屋顶漂移仍有失败记录，后续回退实验另有入口。见[v031 实验台账](../../../experiments/20261117-robodojo-tower-v031.md)。
+
+**恢复提速。** 后台可并行生成顶块和屋顶候选，S0 按原顺序执行。实测同时记录候选接入、按需观测和轨迹段内等待。见[异步规划实测](../../../experiments/20261207-robodojo-tower-async/README.md)。
