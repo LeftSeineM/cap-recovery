@@ -2,7 +2,9 @@
 
 Table-1000 是面向机器人桌面整理任务的 benchmark 与场景资产项目。
 
-[CAP 原子动作与恢复技能库](docs/action-library/README.md) · 按任务查动作、调用参数、运行环境与来源证据。
+[CAP 任务经验目录](docs/action-library/tasks/README.md) · 按任务查看策略、技能和成功案例。
+
+[CAP 原子动作与恢复技能库](docs/action-library/README.md) · 查询动作、调用参数、运行环境与来源证据。
 
 ## 文档
 
