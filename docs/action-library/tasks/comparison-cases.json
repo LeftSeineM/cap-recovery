@@ -1,0 +1,90 @@
+{
+  "source": "CAP three-camera comparisons, 2026-11-23",
+  "scope": "Representative comparison media evidence. Terminal evidence is listed separately in the task pages.",
+  "cases": [
+    {
+      "case": "clean1_make_kong_s0_l36",
+      "takeover_step": 185,
+      "effective_e": 210,
+      "effective_e_kind": "floraE",
+      "comparison_sha256": "aa8382739537ff207e5421f014ef99fe265e03ebaae145660ca93fdd12ba3a5b",
+      "cap_camera_sha256": [
+        "7f25ea74b246aab12378a5fd0db83527715ab9ba7328cf39e26131cb2f66d150",
+        "ebff925742a4a91ae55a4efb3b3b6a76761eab1fd3757ea054b20f444806bfa9",
+        "5a31ba0d28738f38f3606797113f219f16012d6eccb35cc8d419e032c2df7b9a"
+      ]
+    },
+    {
+      "case": "clean2_make_kong_s1_l49",
+      "takeover_step": 185,
+      "effective_e": 210,
+      "effective_e_kind": "floraE",
+      "comparison_sha256": "617d59548417b3e6833addd382d8d17668b3174dbacaa9a9720af01cde50da70",
+      "cap_camera_sha256": [
+        "5f362a4192c4996b1ff1d6d6ff6da992d721838a02b5098cc2a17791fa5c6a8d",
+        "9350e918264ced17c20c3a8177e0381f87c1400c09d3fe1904decff2bf61b8b0",
+        "bfab8fde2e4b69a6ff4870de5990cfbc6ebeb403ce528e87c3f3b8c5ba9f6447"
+      ]
+    },
+    {
+      "case": "clean2_build_tower_s2_l53",
+      "takeover_step": 383,
+      "effective_e": 408,
+      "effective_e_kind": "scoreE",
+      "comparison_sha256": "39917ce8450beb48e36a738ee328ecb81ac87b31b9126c637722dc27f6b9f560",
+      "cap_camera_sha256": [
+        "fc15d6ce3f224ca5777ef0ed7ff9eb914744b52ffc5a3c37017b976bb26857e2",
+        "4d09baca6417fed9d3ea395bc966f68fc8a9eb303883217cb4d4680d26ead813",
+        "dfcc50001f1b8fd37ce148eabeec33b878579c382ccf968395703f48d8315493"
+      ]
+    },
+    {
+      "case": "clean1_pour_liquid_into_cup_s0_l10",
+      "takeover_step": 60,
+      "effective_e": 85,
+      "effective_e_kind": "floraE",
+      "comparison_sha256": "fb34c261f741234faa7dd2b00d4fce550154055a248cfae08c633aefbc9448e5",
+      "cap_camera_sha256": [
+        "69cf9b17d84aadaaeca4cb036aa625318ecd8187e7aa4bf32c406fb4afd3c62e",
+        "671f4c2306a9d5ba9fd632d52fa0aa250be712e7804458dfc7da107a74fa5633",
+        "aa9130f5f7090d7f1caa79fcf34ea89ada7ce817db9eae871ab02c22927e0053"
+      ]
+    },
+    {
+      "case": "clean2_put_bottles_into_dustbin_s0_l20",
+      "takeover_step": 284,
+      "effective_e": 309,
+      "effective_e_kind": "floraE",
+      "comparison_sha256": "e3fb34e4bbd61ebabd37b57e38268b6a63075ff278f75a5b865beba93bd9b64b",
+      "cap_camera_sha256": [
+        "7f4ccfe1a36d4c14277c601c4034c035ced3c397520711b696f8be447dd431c0",
+        "c27b98c9136952be42f76044581aa3f20f92f7b9ab1181682ea8c257fa2383d3",
+        "a50efe5d0e57dc1d235c6fe0ba1a2d6a6bf0d46df22c7ae176ba608cb9f8a574"
+      ]
+    },
+    {
+      "case": "clean1_fold_clothes_s2_l10",
+      "takeover_step": 185,
+      "effective_e": 210,
+      "effective_e_kind": "floraE",
+      "comparison_sha256": "f461671006bcbfeaaef4d91ea57b90c41bbe103b9e7ffe60ebafd546fa0fa7e9",
+      "cap_camera_sha256": [
+        "6a0c3c8bce20963d67531540d31eeff5074de113fcf1d917516868a06c531126",
+        "f2c7151808f73a5961c727ba92f4f0aa8b27fbfd54570123e234aa38af3429e0",
+        "5f1d8534ba3f906f08c8a59cd262659204d6fb921476da26878d3f5472247e7b"
+      ]
+    },
+    {
+      "case": "clean1_stack_bowls_s0_l19",
+      "takeover_step": 1,
+      "effective_e": 0,
+      "effective_e_kind": "floraE",
+      "comparison_sha256": "ec7a43504af2201e955890f87a648566af6ad732abd340727a6023169b0601bd",
+      "cap_camera_sha256": [
+        "93197bd62475666dcc58e8b0bfbfdd96a424624a1e628b2539eabf0920473421",
+        "0b40324cd185a55bac21ba68a08a44cdf093378f3d8da78ff44be90fdc61c04a",
+        "80223379ce002473311d33ccdba4a293de3b8eca4b2d2e49984c8e4bf27e7c9a"
+      ]
+    }
+  ]
+}
